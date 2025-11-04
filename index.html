@@ -28,7 +28,7 @@
             };
         </script>
     </head>
-    <body class="bg-slate-50 text-slate-800 antialiased">
+    <body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
         <header id="header" class="fixed top-0 z-50 w-full bg-white/10 backdrop-blur-xl  transition-all duration-300">
             <div class="container mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex h-16 items-center justify-between">
@@ -75,10 +75,10 @@
             </div>
         </header>
 
-        <main>
+        <main class="w-full overflow-x-hidden">
             <section id="home" class="relative pt-20 pb-16 md:pt-32 md:pb-24 lg:pt-40 lg:pb-32 overflow-hidden">
-                <div class="hero-shape bg-gradient-primary" style="width: 600px; height: 600px; top: -200px; left: -100px;"></div>
-                <div class="hero-shape bg-gradient-primary" style="width: 400px; height: 400px; bottom: -100px; right: -50px; animation-delay: -10s;"></div>
+                <div class="hero-shape bg-gradient-primary" style="width: 600px; height: 600px; top: -200px; left: -300px;"></div>
+                <div class="hero-shape bg-gradient-primary" style="width: 400px; height: 400px; bottom: -100px; right: -200px; animation-delay: -10s;"></div>
 
                 <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                     <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-8 md:gap-12 lg:gap-16">
@@ -86,7 +86,6 @@
                         <div data-aos="fade-up" data-aos-duration="800" class="lg:hidden order-first">
                             <div class="relative max-w-md mx-auto">
                                 <div class="absolute inset-0 bg-gradient-to-br from-primary/20 via-secondary/20 to-primary/10 rounded-3xl blur-2xl transform rotate-6"></div>
-                                <div class="absolute -inset-4 bg-gradient-to-tr from-secondary/15 to-primary/15 rounded-3xl blur-xl"></div>
                                 <div class="relative px-4">
                                     <img src="land.svg" alt="Hero Illustration" class="relative z-10 w-full h-auto" />
                                 </div>
